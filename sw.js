@@ -1,6 +1,6 @@
 // Service Worker：缓存优先 + 后台静默更新。
 // 本地应用没有服务端数据，缓存里就是最新版；升级时把 VERSION 加一，旧缓存自动失效。
-const VERSION = 'personal-assistant-v1';
+const VERSION = 'personal-assistant-v3';
 const ASSETS = [
   './',
   './index.html',
